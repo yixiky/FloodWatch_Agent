@@ -37,7 +37,7 @@ Seoul's record 8 August flood.
   and Random Forest; the spread between them is reported with every score.
 - **Explainable.** SHAP values show which rainfall and land-surface features
   drive each unit's risk.
-- The LLM agent only selects tools and writes the briefing. Every score comes
+- **LLM agent.** The agent only selects tools and writes the briefing. Every score comes
   from deterministic lookup tools over the saved model outputs.
 - **Dashboard.** A plain HTML card per date, generated without any LLM.
 
