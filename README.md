@@ -33,16 +33,12 @@ Seoul's record 8 August flood.
 - **Two-tier alerts.** A *Flood Watch* tier driven by observed radar rainfall
   and a *Flood Warning* tier driven by 12-hour forecast rainfall, following
   Seoul's two-level flood alert system.
-- **Real data, end to end.** Raw KMA radar and forecast archives are decoded
-  and matched to 29,816 drainage units. Labels come from Seoul's official
-  flood-trace survey. No synthetic data.
 - **Ensemble with uncertainty.** Each tier combines LightGBM, XGBoost, CatBoost
   and Random Forest; the spread between them is reported with every score.
 - **Explainable.** SHAP values show which rainfall and land-surface features
   drive each unit's risk.
-- **Agent that cannot invent numbers.** The LLM agent only selects tools and
-  writes the briefing. Every score comes from deterministic lookup tools over the
-  saved model outputs.
+- The LLM agent only selects tools and writes the briefing. Every score comes
+  from deterministic lookup tools over the saved model outputs.
 - **Dashboard.** A plain HTML card per date, generated without any LLM.
 
 ## 🗺️ Study area and data <a id="data"></a>
@@ -68,13 +64,6 @@ Chronological holdout: trained on 1–24 August 2022, tested on 25–31 August
 |---|---|:---:|:---:|:---:|
 | 🟢 Flood Watch | observed radar rain | 0.730 | 0.039 | 28× |
 | 🔴 Flood Warning | forecast rain | 0.735 | 0.059 | 42× |
-
-<table>
-<tr>
-<td align="center"><img src="docs/assets/shap_watch.png" width="100%"><br><sub>Flood Watch: daily and 7-day antecedent rain lead</sub></td>
-<td align="center"><img src="docs/assets/shap_warning.png" width="100%"><br><sub>Flood Warning: forecast peak hourly rain leads</sub></td>
-</tr>
-</table>
 
 ## 🤖 The agent
 
