@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a96a3"/></marker>
+    <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e3f2fd"/><stop offset="1" stop-color="#bbdefb"/></linearGradient>
+  </defs>
+  <rect x="6" y="6" width="1188" height="508" rx="28" fill="#fff" stroke="#1f2a36" stroke-width="3"/>
+
+  <!-- column titles -->
+  <g font-size="22" font-weight="700" fill="#1f2a36" text-anchor="middle">
+    <text x="165" y="52">Real-world inputs</text>
+    <text x="600" y="52">Two-tier ML core</text>
+    <text x="1035" y="52">Agent &amp; outputs</text>
+  </g>
+
+  <!-- inputs -->
+  <g font-size="15" fill="#1f2a36">
+    <g transform="translate(40,80)"><rect width="250" height="76" rx="12" fill="#f5f7fa" stroke="#cfd8e3"/>
+      <g transform="translate(16,16)"><rect width="44" height="44" rx="8" fill="#1565c0"/><path d="M8 34a14 14 0 0 1 28 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M14 34a8 8 0 0 1 16 0" stroke="#fff" stroke-width="3" fill="none"/><circle cx="22" cy="34" r="3" fill="#fff"/></g>
+      <text x="74" y="34" font-weight="700">Radar rainfall</text><text x="74" y="56" fill="#5b6b7b" font-size="13">KMA HSP · 500 m · 10 min</text></g>
+    <g transform="translate(40,170)"><rect width="250" height="76" rx="12" fill="#f5f7fa" stroke="#cfd8e3"/>
+      <g transform="translate(16,16)"><rect width="44" height="44" rx="8" fill="#6a1b9a"/><path d="M10 26a8 8 0 0 1 8-8 10 10 0 0 1 18 4 6 6 0 0 1-2 12H12a6 6 0 0 1-2-8z" fill="#fff"/></g>
+      <text x="74" y="34" font-weight="700">Forecast rainfall</text><text x="74" y="56" fill="#5b6b7b" font-size="13">KMA LDAPS · 1.5 km · 12 h</text></g>
+    <g transform="translate(40,260)"><rect width="250" height="76" rx="12" fill="#f5f7fa" stroke="#cfd8e3"/>
+      <g transform="translate(16,16)"><rect width="44" height="44" rx="8" fill="#e65100"/><path d="M8 30c5-5 9 5 14 0s9 5 14 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M8 20c5-5 9 5 14 0s9 5 14 0" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/></g>
+      <text x="74" y="34" font-weight="700">Flood-trace survey</text><text x="74" y="56" fill="#5b6b7b" font-size="13">Seoul, 2022 · flood labels</text></g>
+    <g transform="translate(40,350)"><rect width="250" height="76" rx="12" fill="#f5f7fa" stroke="#cfd8e3"/>
+      <g transform="translate(16,16)"><rect width="44" height="44" rx="8" fill="#2e7d32"/><path d="M6 36l11-16 8 10 6-7 9 13z" fill="#fff"/></g>
+      <text x="74" y="34" font-weight="700">Land cover &amp; terrain</text><text x="74" y="56" fill="#5b6b7b" font-size="13">impervious, land use, DEM</text></g>
+  </g>
+  <g stroke="#8a96a3" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#a)">
+    <path d="M292 118H330L370 230"/><path d="M292 208H370"/><path d="M292 298H330L370 252"/><path d="M292 388H330L370 270"/>
+  </g>
+
+  <!-- feature pipeline -->
+  <g transform="translate(372,150)"><rect width="150" height="160" rx="14" fill="url(#g1)" stroke="#1565c0" stroke-width="2"/>
+    <g fill="#1565c0" opacity=".85"><rect x="25" y="22" width="22" height="22" rx="3"/><rect x="52" y="22" width="22" height="22" rx="3" opacity=".5"/><rect x="79" y="22" width="22" height="22" rx="3" opacity=".75"/><rect x="106" y="22" width="22" height="22" rx="3" opacity=".35"/>
+      <rect x="25" y="49" width="22" height="22" rx="3" opacity=".4"/><rect x="52" y="49" width="22" height="22" rx="3"/><rect x="79" y="49" width="22" height="22" rx="3" opacity=".3"/><rect x="106" y="49" width="22" height="22" rx="3" opacity=".7"/></g>
+    <text x="75" y="102" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1f2a36">Feature pipeline</text>
+    <text x="75" y="124" text-anchor="middle" font-size="13" fill="#3d4b59">29,816 drainage</text>
+    <text x="75" y="142" text-anchor="middle" font-size="13" fill="#3d4b59">units × day</text></g>
+  <g stroke="#8a96a3" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#a)"><path d="M524 200L586 150"/><path d="M524 262L586 312"/></g>
+
+  <!-- tiers -->
+  <g transform="translate(588,92)"><rect width="210" height="120" rx="14" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+    <text x="105" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#1b5e20">Flood Watch</text>
+    <text x="105" y="54" text-anchor="middle" font-size="13" fill="#2e4a32">observed radar rain</text>
+    <text x="105" y="82" text-anchor="middle" font-size="13" fill="#1f2a36">LightGBM · XGBoost</text>
+    <text x="105" y="100" text-anchor="middle" font-size="13" fill="#1f2a36">CatBoost · RF  + SHAP</text></g>
+  <g transform="translate(588,252)"><rect width="210" height="120" rx="14" fill="#fdecea" stroke="#c62828" stroke-width="2"/>
+    <text x="105" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#b71c1c">Flood Warning</text>
+    <text x="105" y="54" text-anchor="middle" font-size="13" fill="#5a2a2a">12 h forecast rain</text>
+    <text x="105" y="82" text-anchor="middle" font-size="13" fill="#1f2a36">LightGBM · XGBoost</text>
+    <text x="105" y="100" text-anchor="middle" font-size="13" fill="#1f2a36">CatBoost · RF  + SHAP</text></g>
+  <text x="693" y="404" text-anchor="middle" font-size="13" fill="#5b6b7b">score + ensemble-spread uncertainty</text>
+  <g stroke="#8a96a3" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#a)"><path d="M800 152L850 222"/><path d="M800 312L850 248"/></g>
+
+  <!-- risk tools -->
+  <g transform="translate(852,190)"><rect width="100" height="90" rx="12" fill="#f5f7fa" stroke="#5b6b7b" stroke-width="2"/>
+    <path d="M30 26h40M30 40h40M30 54h26" stroke="#5b6b7b" stroke-width="4" stroke-linecap="round"/>
+    <text x="50" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2a36">Risk tools</text></g>
+  <g stroke="#8a96a3" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#a)"><path d="M954 220L1000 160"/><path d="M954 252L1000 320"/></g>
+
+  <!-- agent + dashboard -->
+  <g transform="translate(1002,80)"><rect width="168" height="150" rx="14" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+    <g transform="translate(58,14)"><rect x="4" y="10" width="44" height="34" rx="8" fill="#e65100"/><circle cx="18" cy="27" r="4" fill="#fff"/><circle cx="34" cy="27" r="4" fill="#fff"/><path d="M26 2v8" stroke="#e65100" stroke-width="3"/><circle cx="26" cy="2" r="3" fill="#e65100"/></g>
+    <text x="84" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2a36">LLM agent</text>
+    <text x="84" y="104" text-anchor="middle" font-size="13" fill="#3d4b59">tool calling</text>
+    <text x="84" y="126" text-anchor="middle" font-size="13" fill="#3d4b59">where · why · what</text></g>
+  <g transform="translate(1002,262)"><rect width="168" height="130" rx="14" fill="#f5f7fa" stroke="#1565c0" stroke-width="2"/>
+    <g transform="translate(54,16)"><rect width="60" height="42" rx="5" fill="#fff" stroke="#1565c0" stroke-width="2"/><rect x="7" y="8" width="20" height="26" rx="2" fill="#2e7d32" opacity=".8"/><rect x="33" y="8" width="20" height="26" rx="2" fill="#c62828" opacity=".8"/></g>
+    <text x="84" y="88" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2a36">Dashboard</text>
+    <text x="84" y="110" text-anchor="middle" font-size="13" fill="#3d4b59">HTML card per date</text></g>
+
+  <!-- footer -->
+  <text x="600" y="470" text-anchor="middle" font-size="26" font-weight="800" fill="#1f2a36" font-style="italic">FloodWatch Agent</text>
+  <text x="600" y="496" text-anchor="middle" font-size="14" fill="#5b6b7b">Seoul, August 2022 · real observations · no synthetic data</text>
+</svg>

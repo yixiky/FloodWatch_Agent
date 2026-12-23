@@ -1,0 +1,15 @@
+numpy
+pandas
+pyarrow
+geopandas
+xarray
+cfgrib
+scipy
+scikit-learn
+lightgbm
+xgboost
+catboost
+shap
+matplotlib
+anthropic
+python-dotenv
