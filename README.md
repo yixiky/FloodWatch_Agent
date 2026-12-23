@@ -81,7 +81,7 @@ Tools available to the agent: `flood_watch_risk`, `flood_warning_risk`,
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/yixi-k/FloodWatch_Agent.git
+git clone https://github.com/yixiky/FloodWatch_Agent.git
 cd FloodWatch_Agent
 pip install -r requirements.txt
 cp .env.example .env     # add your API key, and data paths if they are not in ./data
